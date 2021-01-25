@@ -1,0 +1,6 @@
+- Venues
+- Reservations
+- Venue Search (by location and availability)
+- Reviews
+- Bonus: User/Host profiles
+- Bonus: Host Portal UI
