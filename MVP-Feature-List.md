@@ -1,6 +1,10 @@
 - Venues
+- Venue Search 
+   - by city and/or state (search recognizes either)
+   - by venue type
+   - by event type
 - Reservations
-- Venue Search (by location and availability)
 - Reviews
+- Create a Venue
 - Bonus: User/Host profiles
 - Bonus: Host Portal UI
